@@ -70,7 +70,9 @@ function Profile() {
             </div>
             <h2 className="text-3xl font-bold text-blue-900 mb-2">{firstName} {lastName}</h2>
             <p className="text-lg text-blue-600 mb-6">@{userName}</p>
-            <button className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium">
+            <button onClick={()=>{
+                navigate('/edit-profile')
+            }} className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium">
               Edit Profile
             </button>
           </div>
