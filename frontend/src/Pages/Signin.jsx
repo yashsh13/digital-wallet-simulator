@@ -34,7 +34,7 @@ function Signin() {
   return (
     <div className="min-h-screen bg-blue-50 text-blue-900 flex items-center justify-center px-4">
       <div className="w-full max-w-md border border-blue-200 rounded-lg p-8 shadow-sm bg-white">
-        <h1 className="text-2xl font-semibold mb-6 text-center text-blue-900">Sign in</h1>
+        <h1 className="text-2xl font-semibold mb-6 text-center text-blue-900">Log in</h1>
         <form className="space-y-4">
           <div>
             <label className="block text-sm mb-1">Username</label>
@@ -52,7 +52,7 @@ function Signin() {
             loading && <button type="button" className="w-full bg-blue-400 hover:bg-blue-700 text-white rounded-md py-2">Loading ...</button>
           }
           {
-            !loading && <button onClick={handleClick} type="button" className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2">Submit</button>
+            !loading && <button onClick={handleClick} type="button" className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2 cursor-pointer">Submit</button>
           }
         </form>
       </div>

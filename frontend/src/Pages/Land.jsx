@@ -12,13 +12,13 @@ const Land = () => {
           <div>
             <button
               onClick={() => navigate('/signin')}
-              className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300"
+              className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300 cursor-pointer"
             >
               Login
             </button>
             <button
               onClick={() => navigate('/signup')}
-              className="ml-4 bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600 transition duration-300"
+              className="ml-4 bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600 transition duration-300 cursor-pointer"
             >
               Register
             </button>

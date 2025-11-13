@@ -66,11 +66,11 @@ function Dashboard() {
             {login && <button onClick ={()=>{
               localStorage.removeItem('token');
               navigate('/')
-            }} className="w-20 h-10 rounded  bg-blue-600 text-white grid place-items-center text-sm font-bold hover:bg-blue-400 transition-colors">Log Out</button>}
+            }} className="w-20 h-10 rounded  bg-blue-600 text-white grid place-items-center text-sm font-bold hover:bg-blue-400 transition-colors cursor-pointer">Log Out</button>}
             {!login && <button onClick ={()=>{
               navigate('/signin')
             }} className="w-20 h-10 rounded  bg-blue-600 text-white grid place-items-center text-sm font-bold hover:bg-blue-400 transition-colors">Log In</button>}
-            <button onClick={() => navigate('/profile')} className="w-10 h-10 rounded-full bg-blue-600 text-white grid place-items-center text-sm font-bold hover:bg-blue-700 transition-colors">
+            <button onClick={() => navigate('/profile')} className="w-10 h-10 rounded-full bg-blue-600 text-white grid place-items-center text-sm font-bold hover:bg-blue-700 transition-colors cursor-pointer">
             {userName ? userName[0].toUpperCase() : "U"}
           </button>
           </div>
@@ -121,13 +121,13 @@ function Dashboard() {
                         {u.firstName ? u.firstName[0].toUpperCase() : "U"}
                       </div>
                       <div>
-                        <div className="font-medium text-blue-900 max-w-22">{u.firstName} {u.lastName}</div>
+                        <div className="font-medium text-blue-900 max-w-22 md:max-w-60">{u.firstName} {u.lastName}</div>
                         <div className="text-sm text-blue-600">{u.userName}</div>
                       </div>
                     </div>
                     <button onClick={()=>{
                       navigate(`/send?id=${u._id}&name=${u.userName}`)
-                    }} className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium">
+                    }} className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium cursor-pointer">
                       Send Money
                     </button>
                   </div>
@@ -149,7 +149,7 @@ function Dashboard() {
           <button onClick={()=>{
             // navigate('/betting-arena')
             setClicked(true)
-          }} className="px-8 py-4 bg-blue-600 text-white rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors shadow-md">
+          }} className="px-8 py-4 bg-blue-600 text-white rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors shadow-md cursor-pointer">
             Explore Betting Arena
           </button>
         </div>

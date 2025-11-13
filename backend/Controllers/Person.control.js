@@ -117,7 +117,7 @@ export async function SignInController(req,res){
     },process.env.JWT_SECRET)
 
     return res.status(200).json({
-        message : "Sign in Succeed ",
+        message : "Log in Succeed ",
         success : true ,
         error : false,
         token : jwtToken

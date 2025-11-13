@@ -67,11 +67,11 @@ const Signup = () => {
             loading && <button type='button' className='w-full bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2'>Loading</button>
           }
           {
-            !loading && <button onClick={handleClick} type='button' className='w-full bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2'>Create account</button>
+            !loading && <button onClick={handleClick} type='button' className='w-full bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2 cursor-pointer'>Create account</button>
           }
         </form>
         <p className='text-sm text-blue-700 mt-4 text-center'>
-          Already have an account? <a className='underline text-blue-700 hover:text-blue-800' href='/signin'>Sign in</a>
+          Already have an account? <a className='underline text-blue-700 hover:text-blue-800' href='/signin'>Log in</a>
         </p>
       </div>
     </div>
